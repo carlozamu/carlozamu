@@ -14,4 +14,4 @@ I’ve got a bunch of pinned projects, but my favorite is [SwimMind](https://swi
 
 Most of my experiments start in notebooks and end up as APIs, dashboards, or small tools running quietly in the cloud.
 
-If you want to see more of what I build, my projects and notes are on my website: [carlozamuner.it](https://carlozamuner.it)
+If you want to see more of what I build, my projects and notes are on my website: [carlozamuner.it](https://carlozamuner.it/gh)
